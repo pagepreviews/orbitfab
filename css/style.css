@@ -1754,10 +1754,18 @@ select.select::-ms-expand {
     .video-layer-content {
         bottom: auto;
         top: 10rem;
+        -webkit-transition: -webkit-transform 0.4s var(--function);
+        transition: -webkit-transform 0.4s var(--function);
+        transition: transform 0.4s var(--function);
+        transition: transform 0.4s var(--function), -webkit-transform 0.4s var(--function);
     }
     .video-layer-0 .video-layer-content {
-        top: auto;
+        top: auto !important;
         bottom: 8rem;
+    }
+    .header-hidden + .content-site .video-layer-content {
+        -webkit-transform: translateY(-7.8rem);
+                transform: translateY(-7.8rem);
     }
 }
 @media (max-width: 767px) {

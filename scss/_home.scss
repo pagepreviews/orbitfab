@@ -275,13 +275,19 @@
             &-content {
                 bottom: auto;
                 top: 10rem;
+                transition: transform 0.4s $f;
             }
             &-0 {
                 .video-layer-content {
-                    top: auto;
+                    top: auto !important;
                     bottom: 8rem;
                 }
             }
+        }
+    }
+    .header-hidden + .content-site {
+        .video-layer-content {
+            transform: translateY(-7.8rem);
         }
     }
 }
