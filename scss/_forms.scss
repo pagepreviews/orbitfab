@@ -1,0 +1,178 @@
+/* forms */
+.error {
+    color: var(--red) !important;
+    border-color: var(--red) !important;
+}
+.success {
+    color: var(--green) !important;
+    border-color: var(--green) !important;
+}
+.disabled {
+    opacity: 0.3 !important;
+    color: var(--gray) !important;
+    border-color: var(--gray) !important;
+    cursor: default !important;
+}
+input.input-text,
+textarea.textarea,
+select.select {
+    width: 100%;
+    border-radius: 0;
+    transition: color $d $f, background-color $d $f, border-color $d $f;
+    will-change: color, background-color, border-color;
+}
+textarea.textarea {
+    resize: none;
+    font-family: var(--font-family);
+    overflow: auto;
+    height: auto;
+}
+select.select {
+    appearance: none;
+    border-radius: 0;
+    &::-ms-expand {
+        display: none;
+    }
+}
+.checkbox,
+.radio {
+    display: block;
+    input {
+        display: none;
+        &:checked + label {}
+        &:disabled + label {
+            opacity: 0.3;
+        }
+    }
+    label {
+        user-select: none;
+    }
+}
+
+.button {
+    &s {
+        display: flex;
+        gap: 1.6rem;
+        align-items: center;
+    }
+    border: 1px solid transparent;
+    background-color: var(--quaternary);
+    font-family: var(--font-mono);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 1.2;
+    gap: 1.6rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    display: inline-flex;
+    align-items: center;
+    border-radius: 10em;
+    padding: 0.6rem 2.4rem;
+    white-space: nowrap;
+    &:hover {
+        color: var(--quaternary);
+        background-color: var(--accent-light);
+        .button-icon {
+            color: var(--secondary);
+            background-color: var(--quaternary);
+        }
+    }
+    &-ghost {
+        background-color: var(--secondary);
+        border-color: var(--gray);
+        color: var(--tertiary);
+        .button-icon {
+            color: var(--secondary);
+            background-color: var(--quaternary);
+        }
+        &:hover {
+            border-color: var(--accent-light);
+        }
+    }
+    &-link-icon,
+    &-icon {
+        position: relative;
+        margin-right: -1.8rem;
+        width: 3.6rem;
+        height: 3.6rem;
+        border-radius: 50%;
+        background-color: var(--secondary);
+        color: var(--quaternary);
+        transition: color $d $f, background-color $d $f, border-color $d $f;
+        will-change: color, background-color, border-color;
+        img, svg {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate3d(-50%, -50%, 0);
+        }
+    }
+    &-link-icon {
+        margin-right: 0;
+        width: 2.2rem;
+        height: 2.2rem;
+        border: 1px solid currentColor;
+        background-color: transparent;
+    }
+    &-link {
+        align-items: center;
+        white-space: nowrap;
+        display: inline-flex;
+        font-family: var(--font-mono);
+        font-style: normal;
+        font-weight: 400;
+        font-size: 1.4rem;
+        line-height: 100%;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        gap: 1rem;
+        padding: 0.7rem 0;
+        color: var(--quaternary);
+        border-bottom: 1px solid currentColor;
+        &:hover {
+            color: var(--accent);
+            .button-link-icon {
+                color: var(--secondary);
+                background-color: var(--accent);
+                border-color: var(--accent);
+            }
+        }
+    }
+}
+.slider-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.32rem;
+    margin-bottom: 2.8rem;
+}
+.slider-button-prev,
+.slider-button-next {
+    width: 3.8rem;
+    height: 3.8rem;
+    border: 0;
+    border-radius: 50%;
+    background-color: var(--secondary);
+    color: var(--white);
+    position: relative;
+    transition: opacity $d $f, color $d $f, background-color $d $f;
+    svg {
+        display: block;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate3d(-50%, -50%, 0);
+    }
+    &:hover {
+        background-color: var(--tertiary);
+        color: var(--secondary);
+    }
+    &:disabled {
+        pointer-events: none;
+        opacity: 0.4;
+    }
+}
+.slider-button-prev {
+    transform: rotate(180deg);
+}

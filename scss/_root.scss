@@ -1,0 +1,91 @@
+:root {
+
+    --primary: #ffffff;
+    --secondary: #F5F2F0;
+    --tertiary: #201E25;
+    --quaternary: #2C2837;
+
+    --text: #201E25;
+    --accent: #5D1499;
+    --accent-light: #B9A0F0;
+    --hover: #5D1499;
+
+    --white: #ffffff;
+    --ivory: #FFF8F2;
+    --black: #000000;
+    --gray: #9B9B9B;
+    --gray-light: #f2f4f4;
+    --gray-dark: #333333;
+    --green: #00c100;
+    --red: #ef343b;
+
+
+    --gradient: linear-gradient(180deg, #FFFFFF 0%, #D0E9FF 136.39%);
+
+    --font-family: 'Geist', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-mono: 'Geist Mono', 'Courier New', Courier, monospace;
+    --font-size-html: 10px;
+    --font-weight: 400;
+    --font-size-small: 1.8rem;
+    --font-size: 2rem;
+    --font-size-large: 2rem;
+    --font-size-xlarge: 2rem;
+    --font-size-xxlarge: 2.4rem;
+    --line-height: 1.25;
+    --line-height-heading: 1.2;
+    --letter-spacing: 0.1em;
+
+    --container: 144rem;
+    --gap: 4rem;
+
+    --border-radius: 7.5rem;
+    --border-width: 1px;
+    --border-width-bold: 2px;
+
+    --duration: 0.25s;
+    --duration2: 2.5s;
+    --function: cubic-bezier(0.4, 0.0, 0.2, 1);
+    --function2: cubic-bezier(0.8, 0, 1, 1);
+
+    --overlay: rgba(0, 0, 0, 0.8);
+    --shadow: 0 2px 6px -2px rgba(22, 22, 19, 0.1);
+
+    --z-index-navigation: 3000;
+    --z-index-modal: 4001;
+    --z-index-overlay: 4000;
+}
+
+.dark {
+    --primary: #201E25;
+    --secondary: #2C2837;
+    --tertiary: #F5F2F0;
+    --quaternary: #ffffff;
+
+    --text: #F5F2F0;
+    --accent: #B9A0F0;
+    color: var(--text);
+}
+
+$d: var(--duration);
+$f: var(--function);
+
+$mobile: 767px;
+$tablet: 992px;
+$desktop: 1199px;
+
+@media (max-width: $desktop) {}
+@media (max-width: $tablet) {
+    :root {
+        --gap: 3.2rem;
+        --footer: 76rem;
+        --font-size: 1.8rem;
+        --border-radius: 5rem;
+
+        --font-size: 1.8rem;
+    }
+}
+@media (max-width: $mobile) {
+    :root {
+        --gap: 2.4rem;
+    }
+}

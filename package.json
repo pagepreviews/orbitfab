@@ -1,0 +1,10 @@
+{
+  "name": "prepros-project",
+  "version": "1.0.0",
+  "description": "This is a dummy package.json file created by Prepros to manage packages with NPM. You can edit this file to add your own information.",
+  "devDependencies": {
+    "html-prettify": "^1.0.7",
+    "locomotive-scroll": "^5.0.1",
+    "prettier": "^3.9.5"
+  }
+}

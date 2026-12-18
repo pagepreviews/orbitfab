@@ -1,0 +1,104 @@
+.features {
+    --padding: 16rem;
+    padding-top: var(--padding);
+    padding-bottom: var(--padding);
+    &-header {
+        .section-header {
+            margin-bottom: 8rem;
+        }
+    }
+    &-wrapper {}
+    &-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.6rem;
+    }
+    &-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+        min-height: 31.2rem;
+        gap: 1.6rem;
+        padding: 3.2rem;
+        background: var(--white);
+        border-radius: 0.8rem;
+        &-caption {
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1.6rem;
+        }
+        &-icon {}
+        &-number {
+            text-align: right;
+            opacity: 0.45;
+        }
+        &-text {
+            width: 100%;
+            .description {
+                opacity: 0.68;
+            }
+        }
+        &-title {
+            margin-bottom: 1.2rem;
+        }
+    }
+}
+@media (max-width: $tablet) {
+    .features {
+        --padding: 10rem;
+        &-header {
+            .section-header {
+                margin-bottom: 4rem;
+            }
+        }
+        &-list {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+.intro {
+    padding-top: 16.8rem;
+    padding-bottom: 5.8rem;
+    position: relative;
+    background-color: var(--primary);
+    .container {
+        position: relative;
+        z-index: 2;
+    }
+    .title {
+        margin-bottom: 4rem;
+        max-width: 65.6rem;
+        h1, h2, h3, h4, h5, h6 {
+            text-wrap: pretty;
+        }
+    }
+    &-push {
+        height: 47.5rem;
+        font-size: 0;
+        line-height: 0;
+    }
+    &-stages {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.6rem;
+    }
+    &-stage {
+        padding: 3.2rem;
+        background: var(--secondary);
+        backdrop-filter: blur(10px);
+        border-radius: 0.8rem;
+        &-number {
+            margin-bottom: 2.4rem;
+        }
+        &-title {
+            margin-bottom: 0.8rem;
+        }
+        .description {
+            opacity: 0.68;
+        }
+    }
+}
