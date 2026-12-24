@@ -1,18 +1,1 @@
-<svg width="49" height="49" viewBox="0 0 49 49" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_1748_18616)">
-<path d="M2 11.2H0V0H11.2V2H2V11.2Z" fill="#5E1499"/>
-<path d="M11.2 48.81H0V37.61H2V46.81H11.2V48.81Z" fill="#5E1499"/>
-<path d="M48.8094 11.2H46.8094V2H37.6094V0H48.8094V11.2Z" fill="#5E1499"/>
-<path d="M48.8094 48.81H37.6094V46.81H46.8094V37.61H48.8094V48.81Z" fill="#5E1499"/>
-<path d="M38.5096 38.61H10.0996V10.2H38.5096V38.61ZM12.0996 36.61H36.5096V12.2H12.0996V36.61Z" fill="#2D2837"/>
-<path d="M24.8407 24.9399H14.7207V14.8199H24.8407V24.9399ZM16.7207 22.9399H22.8407V16.8199H16.7207V22.9399Z" fill="#2D2837"/>
-<path d="M33.9794 34.08H23.8594V23.96H33.9794V34.08ZM25.8494 32.08H31.9694V25.96H25.8494V32.08Z" fill="#2D2837"/>
-<path d="M33.9795 21.5299H31.9795V16.8199H27.2695V14.8199H33.9795V21.5299Z" fill="#ADADAD"/>
-<path d="M21.5207 34.08H14.7207V27.37H16.7207V32.08H21.5207V34.08Z" fill="#ADADAD"/>
-</g>
-<defs>
-<clipPath id="clip0_1748_18616">
-<rect width="48.81" height="48.81" fill="white"/>
-</clipPath>
-</defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 49 49"><g clip-path="url(#a)"><path fill="#5E1499" d="M2 11.2H0V0h11.2v2H2v9.2zM11.2 48.81H0v-11.2h2v9.2h9.2v2zM48.81 11.2h-2V2h-9.2V0h11.2v11.2zM48.81 48.81h-11.2v-2h9.2v-9.2h2v11.2z"/><path fill="#2D2837" d="M38.51 38.61H10.1V10.2h28.41v28.41zm-26.41-2h24.41V12.2H12.1v24.41z"/><path fill="#2D2837" d="M24.84 24.94H14.72V14.82h10.12v10.12zm-8.12-2h6.12v-6.12h-6.12v6.12z"/><path fill="#2D2837" d="M33.98 34.08H23.86V23.96h10.12v10.12zm-8.13-2h6.12v-6.12h-6.12v6.12z"/><path fill="#ADADAD" d="M33.98 21.53h-2v-4.71h-4.71v-2h6.71v6.71zM21.52 34.08h-6.8v-6.71h2v4.71h4.8v2z"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0H48.81V48.81H0z"/></clipPath></defs></svg>

@@ -71,12 +71,33 @@ select.select {
     border-radius: 10em;
     padding: 0.6rem 2.4rem;
     white-space: nowrap;
+    position: relative;
+    &-text {
+        position: relative;
+        z-index: 2;
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0.7rem;
+        right: 0.7rem;
+        bottom: 0.7rem;
+        width: 3.4rem;
+        background: var(--accent-light);
+        border-radius: 10em;
+        transition: all 0.3s ease-in-out;
+    }
     &:hover {
         color: var(--quaternary);
-        background-color: var(--accent-light);
         .button-icon {
             color: var(--secondary);
             background-color: var(--quaternary);
+        }
+        &::after {
+            width: calc(100% + 2px);
+            top: -1px;
+            bottom: -1px;
+            right: -1px;
         }
     }
     &-ghost {
@@ -89,10 +110,12 @@ select.select {
         }
         &:hover {
             border-color: var(--accent-light);
+            // border-color: transparent;
         }
     }
     &-link-icon,
     &-icon {
+        z-index: 2;
         position: relative;
         margin-right: -1.8rem;
         width: 3.6rem;
@@ -117,6 +140,8 @@ select.select {
         background-color: transparent;
     }
     &-link {
+        background-color: transparent;
+        border: 0;
         align-items: center;
         white-space: nowrap;
         display: inline-flex;
@@ -130,13 +155,24 @@ select.select {
         gap: 1rem;
         padding: 0.7rem 0;
         color: var(--quaternary);
-        border-bottom: 1px solid currentColor;
+        position: relative;
+        overflow: hidden;
+        &::after {
+            position: absolute;
+            content: "";
+            height: 1px;
+            bottom: 0;
+            width: 100%;
+            background-color: currentColor;
+        }
         &:hover {
             color: var(--accent);
+            &::after {
+                animation: .6s forwards linkbutton-underline-replay;
+            }
             .button-link-icon {
                 color: var(--secondary);
                 background-color: var(--accent);
-                border-color: var(--accent);
             }
         }
     }
@@ -144,35 +180,72 @@ select.select {
 .slider-buttons {
     display: flex;
     justify-content: flex-end;
-    gap: 0.32rem;
-    margin-bottom: 2.8rem;
+    gap: 1.6rem;
+    margin-bottom: 0.8rem;
 }
 .slider-button-prev,
 .slider-button-next {
-    width: 3.8rem;
-    height: 3.8rem;
-    border: 0;
+    width: 4.8rem;
+    height: 4.8rem;
+    background-color: transparent;
     border-radius: 50%;
-    background-color: var(--secondary);
-    color: var(--white);
+    border: 1px solid var(--accent);
+    color: var(--accent);
     position: relative;
     transition: opacity $d $f, color $d $f, background-color $d $f;
     svg {
         display: block;
+        margin: 0;
+        width: 1.6rem;
+        height: auto;
         position: absolute;
         left: 50%;
         top: 50%;
         transform: translate3d(-50%, -50%, 0);
     }
     &:hover {
-        background-color: var(--tertiary);
-        color: var(--secondary);
+        background-color: var(--accent);
+        color: var(--primary);
     }
     &:disabled {
         pointer-events: none;
-        opacity: 0.4;
+        opacity: 0.3;
     }
 }
 .slider-button-prev {
     transform: rotate(180deg);
+}
+
+@keyframes linkbutton-underline-in {
+    0% {
+        transform-origin: 0;
+        transform: scaleX(0)
+    }
+
+    to {
+        transform-origin: 0;
+        transform: scaleX(1)
+    }
+}
+
+@keyframes linkbutton-underline-replay {
+    0% {
+        transform-origin: 100%;
+        transform: scaleX(1)
+    }
+
+    49% {
+        transform-origin: 100%;
+        transform: scaleX(0)
+    }
+
+    50% {
+        transform-origin: 0;
+        transform: scaleX(0)
+    }
+
+    to {
+        transform-origin: 0;
+        transform: scaleX(1)
+    }
 }

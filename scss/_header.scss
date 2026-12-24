@@ -65,8 +65,13 @@
             background: rgba(32, 30, 37, 0.55);
             backdrop-filter: blur(12px);
             border-radius: 0.8rem;
+            transition: all 0.3s $f;
         }
         &:hover {
+            .header-panel-background {
+                background: rgba(32, 30, 37, 0.86);
+                backdrop-filter: blur(6px);
+            }
             .header-dropdown {
                 opacity: 1;
                 pointer-events: auto;

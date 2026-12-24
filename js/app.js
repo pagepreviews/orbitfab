@@ -45,29 +45,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
     //----------------------------//
 
-    const sequence = document.querySelector('.video-sequence');
-    if (!sequence) return;
+    const locomotiveScroll = new LocomotiveScroll({
+        lenisOptions: {
+            syncTouch: false,
+            prevent: node => node.id === 'modalSelector' || node.closest('.modal-panel') !== null
+        }
+    });
 
-    initVideoSequence(sequence);
+    const sequence = document.querySelector('.video-sequence');
+    if (sequence) {
+        initVideoSequence(sequence);
+    }
 
     function initVideoSequence(sequence) {
         const video = sequence.querySelector('#scroll-video');
-        const layers = Array.from(sequence.querySelectorAll('.layer'));
+        const layers = Array.from(document.querySelectorAll('.layer'));
         if (!video || !layers.length) return;
 
-        const locomotiveScroll = new LocomotiveScroll({
-            lenisOptions: {
-                prevent: node => node.id === 'modalSelector' || node.closest('.modal-panel') !== null
-            }
-        });
 
         const timings = [
             [0, 1], //intro
             [1, 2], //nest
             [2, 3], //raven
             [3, 5], //grip
-            [5, 6], //rafti
-            [6, 7]  //out
+            [5, 7], //rafti
+            [7, 7]  //out
         ];
 
         const LAG = 0.25;
@@ -200,6 +202,80 @@ document.addEventListener('DOMContentLoaded', () => {
         } else {
             video.addEventListener('loadedmetadata', () => requestAnimationFrame(raf), { once: true });
         }
+    }
+
+    //---------------------------------------//
+
+    const sectionTransitions = document.querySelectorAll('.section-transition');
+
+    function updateSectionTransitions() {
+        const viewportHeight = window.innerHeight;
+
+        sectionTransitions.forEach(transition => {
+            const rect = transition.getBoundingClientRect();
+            const progress = Math.min(1, Math.max(0, 0.75 - rect.top / viewportHeight));
+            const progressOpacity = Math.min(1, Math.max(0, (progress - 0.3) / 0.4));
+
+            const previousSection = [...document.querySelectorAll('.section-sticky')].filter(section =>
+                section.compareDocumentPosition(transition) & Node.DOCUMENT_POSITION_FOLLOWING
+            ).pop();
+
+            if (!previousSection) return;
+
+            const opacity = progressOpacity;
+            const scale = 1 - progress * 0.07;
+
+            previousSection.querySelectorAll('.object-mask').forEach(el => {
+                el.style.opacity = opacity;
+            });
+
+            previousSection.querySelectorAll('.object-scale').forEach(el => {
+                el.style.transform = `scale(${scale})`;
+            });
+        });
+    }
+
+    locomotiveScroll.lenisInstance.on('scroll', updateSectionTransitions);
+    updateSectionTransitions();
+
+    //---------------------------------------//
+
+    const objectBlurElements = document.querySelectorAll('.object-blur');
+
+    function updateObjectBlur() {
+        const viewportHeight = window.innerHeight;
+
+        objectBlurElements.forEach(el => {
+            const rect = el.getBoundingClientRect();
+            const progress = Math.min(1, Math.max(0, 1 - rect.top / (viewportHeight * 0.75)));
+            const blur = 10 * (1 - progress * 1.3);
+
+            el.style.filter = `blur(${blur}px)`;
+        });
+    }
+
+    locomotiveScroll.lenisInstance.on('scroll', updateObjectBlur);
+    updateObjectBlur();
+
+    //---------------------------------------//
+
+    const gradientTexts = document.querySelectorAll('.gradient-text');
+
+    if (gradientTexts.length) {
+        function updateGradientTexts() {
+            gradientTexts.forEach(el => {
+                if (el.classList.contains('is-active')) return;
+
+                const rect = el.getBoundingClientRect();
+
+                if (rect.top < window.innerHeight * 0.5 && rect.bottom > 0) {
+                    el.classList.add('is-active');
+                }
+            });
+        }
+
+        locomotiveScroll.lenisInstance.on('scroll', updateGradientTexts);
+        updateGradientTexts();
     }
 
     //---------------------------------------//
@@ -363,45 +439,155 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    //gallery
+    let gallerySlider = new Swiper('.gallery-slider', {
+        slidesPerView: 'auto',
+        spaceBetween: 24,
+        loop: true,
+        speed: 10000,
+        allowTouchMove: false,
+        autoplay: {
+            delay: 0,
+            disableOnInteraction: false,
+        }
+    });
+
     //latest-news
     let latestNewsSlider = new Swiper('.latest-news-slider', {
         slidesPerView: 1,
-        spaceBetween: 24,
+        spaceBetween: 8,
         breakpoints: {
             767: {
                 slidesPerView: 2,
+                spaceBetween: 24,
             },
             992: {
                 slidesPerView: 3,
+                spaceBetween: 24,
             }
         }
     });
 
-    //mission
-    const missionSlider = new Swiper('.mission-slider', {
+    //categories
+    let categoriesSlider = new Swiper('.categories-slider', {
+        slidesPerView: 'auto',
+        spaceBetween: 0,
+        breakpoints: {
+            767: {
+                spaceBetween: 16,
+            },
+            992: {
+                spaceBetween: 24,
+            }
+        }
+    });
+
+    //values
+    let valuesSlider = new Swiper('.values-slider', {
+        slidesPerView: 'auto',
+        spaceBetween: 24,
+        navigation: {
+            nextEl: '.values-slider-next',
+            prevEl: '.values-slider-prev',
+        },
+    });
+
+    //accordion-fixed
+    const accordionFixedSlider = new Swiper('.accordion-fixed-slider', {
         slidesPerView: 'auto',
         spaceBetween: 8,
-        watchOverflow: true,
-        slideToClickedSlide: false,
+        speed: 600,
+        allowTouchMove: false,
+        // watchOverflow: true,
+        // slideToClickedSlide: false,
+        breakpoints: {
+            992: {
+                spaceBetween: 0,
+            }
+        }
     });
 
-    const slides = [...missionSlider.slides];
+    const accordionFixed = document.querySelector('.accordion-fixed');
+    const accordionLayers = document.querySelectorAll('.accordion-fixed-layer');
 
-    function open(index) {
-        slides.forEach(s => s.classList.remove('is-open'));
-        slides[index].classList.add('is-open');
+    if (accordionFixed && accordionLayers.length && accordionFixedSlider) {
+        function updateAccordionFixed() {
+            let activeIndex = 0;
+            accordionLayers.forEach((layer, index) => {
+                if (layer.getBoundingClientRect().top <= 0) {
+                    activeIndex = index + 1;
+                }
+            });
+            activeIndex = Math.min(activeIndex, accordionFixedSlider.slides.length - 1);
+            if (accordionFixedSlider.activeIndex !== activeIndex) {
+                accordionFixedSlider.slideTo(activeIndex);
+            }
+            accordionFixedSlider.slides.forEach((slide, index) => {
+                slide.classList.toggle('is-open', index === activeIndex);
+            });
+        }
+        locomotiveScroll.lenisInstance.on('scroll', updateAccordionFixed);
+        updateAccordionFixed();
     }
 
-    slides.forEach((slide, i) => {
-        slide.addEventListener('click', () => open(i));
-        slide.addEventListener('transitionend', e => {
-            if (e.propertyName !== 'width' || !slide.classList.contains('is-open')) return;
-            missionSlider.update();
-            missionSlider.slideTo(i, 400);
-        });
-    });
+    //------------------------------//
 
-    open(0);
+    const videoPlayOnce = document.querySelectorAll('.video-play-once');
+
+    if (videoPlayOnce.length) {
+        function updateVideoPlayOnce() {
+            videoPlayOnce.forEach(video => {
+                if (video.dataset.played) return;
+
+                const rect = video.getBoundingClientRect();
+
+                if (rect.top < window.innerHeight * 0.25 && rect.bottom > 0) {
+                    video.dataset.played = 'true';
+                    video.play();
+                }
+            });
+        }
+
+        locomotiveScroll.lenisInstance.on('scroll', updateVideoPlayOnce);
+        updateVideoPlayOnce();
+    }
+
+    //------------------------------//
+
+    //mission
+
+    if (document.querySelector('.mission-slider')) {
+        const missionSlider = new Swiper('.mission-slider', {
+            slidesPerView: 'auto',
+            spaceBetween: 8,
+            watchOverflow: true,
+            slideToClickedSlide: false,
+            breakpoints: {
+                992: {
+                    spaceBetween: 0,
+                }
+            }
+        });
+
+        const slides = [...missionSlider.slides];
+
+        function open(index) {
+            slides.forEach(s => s.classList.remove('is-open'));
+            slides[index].classList.add('is-open');
+        }
+
+        slides.forEach((slide, i) => {
+            slide.addEventListener('click', () => open(i));
+            slide.addEventListener('transitionend', e => {
+                if (e.propertyName !== 'width' || !slide.classList.contains('is-open')) return;
+                missionSlider.update();
+                missionSlider.slideTo(i, 400);
+            });
+        });
+
+        open(0);
+    }
+
 
 
     //share

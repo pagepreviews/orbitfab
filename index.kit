@@ -4,10 +4,11 @@
     <!-- @import "parts/_header.kit" -->
     <div class="content-site">
 
-        <div class="video-sequence active-layer-0 dark">
 
+        <div class="video-sequence active-layer-0 dark section-sticky">
+            <div class="object-mask"></div>
             <div class="video-sticky layer-0">
-                <div class="background">
+                <div class="background object-scale">
                     <video id="scroll-video" poster="upload/orbitfab.jpg" muted playsinline width="1920" height="1080" preload="auto">
                         <source src="upload/orbitfab.mp4" type="video/mp4">
                     </video>
@@ -134,7 +135,7 @@
                                 <div class="video-navigation-more">
                                     <div class="video-navigation-more-wrap">
                                         <div class="description">
-                                            <p>RAVEN flies the final approach and docks. GRIP makes the mechanical capture and the fluid connection. Nothing on your spacecraft has to move.</p>
+                                            <p>RAVEN's onboard RPOD system flies the final approach and docks. GRIP makes the mechanical capture and the fluid connection. Nothing on your spacecraft has to move.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -169,18 +170,15 @@
                 <!-- /.video-content -->
             </div>
             <!-- /.hero -->
-
-            <div class="layer layer-1" id="nest"></div>
-            <div class="layer layer-2" id="raven"></div>
-            <div class="layer layer-3" id="grip"></div>
-            <div class="layer layer-4" id="rafti"></div>
-            <div class="layer layer-5"></div>
-
         </div>
         <!-- /.video-sequence -->
+        <div class="layer layer-1" id="nest"></div>
+        <div class="layer layer-2" id="raven"></div>
+        <div class="layer layer-3" id="grip"></div>
+        <div class="layer layer-4" id="rafti"></div>
+        <div class="layer layer-5"></div>
 
-        <section class="about">
-            <div class="background-parallax" data-scroll data-scroll-speed="0.2"></div>
+        <section class="about section-transition">
             <div class="container">
                 <div class="about-columns">
                     <div class="about-column">
@@ -219,7 +217,7 @@
 
         <section class="mission">
             <div class="hr">
-                <div class="container">
+                <div class="container-fluid">
                     <div class="hr-line"></div>
                 </div>
             </div>
@@ -370,7 +368,6 @@
         </section>
         <!-- /.mission -->
 
-
         <section class="logos">
             <div class="container">
                 <div class="title h1">
@@ -432,73 +429,73 @@
         </section>
         <!-- /.logos -->
 
-        <section class="latest-news">
+        <section class="latest-news section-sticky">
             <div class="hr">
-                <div class="container">
+                <div class="container-fluid">
                     <div class="hr-line"></div>
                 </div>
             </div>
-            <div class="latest-news-header container">
-                <header class="section-header">
-                    <div class="title h1">
-                        <h3><span class="accent">Latest</span> from Orbit Fab</h3>
-                    </div>
-                    <div class="buttons">
-                        <a href="#" class="button-link">
-                            <span class="button-text">
-                                All News
-                            </span>
-                            <span class="button-link-icon">
-                                <!-- @import "images/link-arrow.svg" -->
-                            </span>
-                        </a>
-                    </div>
-                </header>
-            </div>
-            <!-- /.container -->
-            <div class="latest-news-wrapper">
-                <div class="container">
-                    <div class="latest-news-slider swiper">
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide">
-                                <a class="article-link" href="#">
-                                    <span class="article-link-thumb hover-zoom">
-                                        <img src="upload/latest-news-3.jpg" alt="">
-                                    </span>
-                                    <span class="article-link-caption caption">Oct 06, 2026 · Press release</span>
-                                    <span class="article-link-title">Orbit Fab finalises new RAFTI High Pressure refuelling interface lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint, libero</span>
-                                </a>
-                            </div>
-                            <div class="swiper-slide">
-                                <a class="article-link" href="#">
-                                    <span class="article-link-thumb hover-zoom">
-                                        <img src="upload/latest-news-1.jpg" alt="">
-                                    </span>
-                                    <span class="article-link-caption caption">Sep 28, 2026 · Press release</span>
-                                    <span class="article-link-title">Orbit Fab Appoints Meghan Allen to Lead Strategy and Government Affairs lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint, libero</span>
-                                </a>
-                            </div>
-                            <div class="swiper-slide">
-                                <a class="article-link" href="#">
-                                    <span class="article-link-thumb hover-zoom">
-                                        <img src="upload/latest-news-2.jpg" alt="">
-                                    </span>
-                                    <span class="article-link-caption caption">Jul 07, 2026 · Press release</span>
-                                    <span class="article-link-title">Orbit Fab Announces New Leadership, Board Appointments, and Opening of lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint, libero</span>
-                                </a>
+            <div class="object-mask"></div>
+            <div class="object-scale">
+                <div class="latest-news-header container">
+                    <header class="section-header">
+                        <div class="title h1">
+                            <h3><span class="accent">Latest</span> from Orbit Fab</h3>
+                        </div>
+                        <div class="buttons">
+                            <a href="#" class="button-link">
+                                <span class="button-text">
+                                    All News
+                                </span>
+                                <span class="button-link-icon">
+                                    <!-- @import "images/link-arrow.svg" -->
+                                </span>
+                            </a>
+                        </div>
+                    </header>
+                </div>
+                <!-- /.container -->
+                <div class="latest-news-wrapper">
+                    <div class="container">
+                        <div class="latest-news-slider swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <a class="article-link" href="#">
+                                        <span class="article-link-thumb hover-zoom">
+                                            <img src="upload/latest-news-3.jpg" alt="">
+                                        </span>
+                                        <span class="article-link-caption caption">Oct 06, 2026 · Press release</span>
+                                        <span class="article-link-title">Orbit Fab finalises new RAFTI High Pressure refuelling interface lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint, libero</span>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a class="article-link" href="#">
+                                        <span class="article-link-thumb hover-zoom">
+                                            <img src="upload/latest-news-1.jpg" alt="">
+                                        </span>
+                                        <span class="article-link-caption caption">Sep 28, 2026 · Press release</span>
+                                        <span class="article-link-title">Orbit Fab Appoints Meghan Allen to Lead Strategy and Government Affairs lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint, libero</span>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a class="article-link" href="#">
+                                        <span class="article-link-thumb hover-zoom">
+                                            <img src="upload/latest-news-2.jpg" alt="">
+                                        </span>
+                                        <span class="article-link-caption caption">Jul 07, 2026 · Press release</span>
+                                        <span class="article-link-title">Orbit Fab Announces New Leadership, Board Appointments, and Opening of lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint, libero</span>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
+                <!-- /.latest-news-wrapper -->
             </div>
-            <!-- /.latest-news-wrapper -->
         </section>
         <!-- /.latest-news -->
 
-        <div class="spacer mobile-hide"></div>
-
-        <section class="products dark">
-            <div class="background-parallax" data-scroll data-scroll-speed="0.2"></div>
+        <section class="products dark section-transition">
             <div class="container">
                 <header class="section-header">
                     <div class="title h1">
@@ -576,7 +573,7 @@
 
         <section class="connect dark">
             <div class="hr">
-                <div class="container">
+                <div class="container-fluid">
                     <div class="hr-line"></div>
                 </div>
             </div>

@@ -1,0 +1,681 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Orbitfab</title>
+        <meta name="description" content="description">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.min.css">
+        <link rel="icon" href="favicon.svg" media="(prefers-color-scheme: light)" type="image/svg+xml">
+        <link rel="icon" href="favicon-dark.svg" media="(prefers-color-scheme: dark)" type="image/svg+xml">
+        <link rel="alternate icon" href="favicon.ico" sizes="any" media="(prefers-color-scheme: light)">
+        <link rel="alternate icon" href="favicon-dark.ico" sizes="any" media="(prefers-color-scheme: dark)">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="format-detection" content="address=no">
+        <meta name="robots" content="noindex">
+        <meta name="googlebot" content="noindex">
+        <link rel="stylesheet" href="css/locomotive-scroll.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css">
+    </head>
+    <body class=""><main class="main-site">
+<div class="navigation-mobile" id="modalSelector">
+    <ul class="menu-mobile">
+        <li>
+            <a href="nest.html">
+                NEST
+            </a>
+        </li>
+        <li>
+            <a href="raven.html">
+                RAVEN
+            </a>
+        </li>
+        <li>
+            <a href="rafti.html">
+                RAFTI
+            </a>
+            <ul>
+                <li><a href="rafti.html">Chemical Propulsion</a></li>
+                <li><a href="#">Electric Propulsion</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#company">
+                Company
+            </a>
+            <ul>
+                <li><a href="#company">About Us</a></li>
+                <li><a href="#">Missions</a></li>
+                <li><a href="#">Careers</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#newsroom">
+                Newsroom
+            </a>
+            <ul>
+                <li><a href="#newsroom">News and Media</a></li>
+                <li><a href="#">Blogs</a></li>
+                <li><a href="#">Media Kit</a></li>
+            </ul>
+        </li>
+    </ul>
+    <div class="dark">
+        <a href="#" class="button">
+            <span class="button-text">
+                Contact
+            </span>
+            <span class="button-icon">
+<svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 5.03027H10.5M6 9.53027L10.5 5.03027L6 0.530273" stroke-width="1.5" stroke="currentColor"/></svg>            </span>
+        </a>
+    </div>
+</div>
+<header class="header-site">
+    <button class="navigation-toggle"><span class="navigation-toggle-icon"></span></button>
+    <div class="header-container container-fluid">
+        <div class="header-panel">
+            <div class="header-panel-background"></div>
+            <div class="header-logo">
+                <a href="index.html" class="header-logo-link">
+<svg width="179" height="28" viewBox="0 0 179 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M26.6778 14.6795C26.6251 15.8099 26.4421 16.9091 26.1412 17.9565C25.8252 19.048 25.3864 20.0851 24.8348 21.0495C22.5656 25.0317 18.4358 27.7747 13.6992 27.9899C13.4961 28.0002 13.283 28.0002 13.0799 28.0002C7.18992 28.0002 2.17001 24.1502 0.274383 18.7602C0.264353 18.7291 0.244293 18.641 0.206681 18.5114C-0.257196 16.7406 1.03915 14.9802 2.81693 14.9802H11.2269L9.9481 18.151H3.43627C3.39866 18.151 3.38863 18.1899 3.38863 18.221C4.99339 22.1099 8.72698 24.8295 13.0899 24.8295H13.5062C17.3401 24.6739 20.6699 22.3691 22.38 19.0636C23.0997 17.6739 23.5309 16.108 23.5936 14.4514C23.6889 11.9158 22.9342 9.56432 21.5977 7.67432C20.7753 6.50765 19.7322 5.51987 18.5336 4.77061C18.3205 4.64098 18.1098 4.51136 17.8867 4.39987C16.4449 3.62987 14.81 3.1995 13.0799 3.1995C8.67934 3.1995 4.91566 5.98136 3.35102 9.91951C3.34099 9.92988 3.35854 9.94024 3.35854 9.94024H15.6902L15.6525 10.031L14.4239 13.0799V13.111H2.53861C0.7182 13.111 -0.507941 11.1899 0.206681 9.46061C1.12441 6.70987 2.85705 4.35062 5.10121 2.67062C7.34538 1.00099 10.1011 0.0106167 13.0799 0.0106167V0.000244141C15.2263 0.000244141 17.2573 0.510982 19.0652 1.43135C19.2407 1.50913 19.4137 1.61024 19.5892 1.70098C23.9998 4.1795 26.9285 9.08987 26.6778 14.6795Z" fill="currentColor"/>
+<path d="M37.3797 21.4229C33.601 21.4229 31.7681 19.5277 31.7681 15.6206V12.4084C31.7681 8.50139 33.601 6.6062 37.3797 6.6062H46.0154C49.7941 6.6062 51.627 8.50139 51.627 12.4084V15.6206C51.627 19.5277 49.7941 21.4229 46.0154 21.4229H37.3797ZM38.0718 10.1788C36.2088 10.1788 35.2208 11.2003 35.2208 13.1266V14.9155C35.2208 16.8418 36.2088 17.8632 38.0718 17.8632H45.3233C47.1863 17.8632 48.1743 16.8418 48.1743 14.9155V13.1266C48.1743 11.2003 47.1863 10.1788 45.3233 10.1788H38.0718Z" fill="currentColor"/>
+<path d="M68.1837 21.0521L65.3101 17.2513C65.2625 17.1917 65.1948 17.1502 65.1171 17.1502H58.4347C58.2993 17.1502 58.184 17.2591 58.184 17.4095V21.0495H54.2573V6.97949H67.5744C70.7187 6.97949 72.2457 8.44949 72.2457 11.4699C72.2457 13.4195 71.3757 14.9102 69.5753 15.9991C69.5176 16.038 69.47 16.1002 69.46 16.1702C69.4499 16.2402 69.46 16.3206 69.4976 16.3699L72.8149 21.0495H68.1812L68.1837 21.0521ZM58.4272 10.031C58.2918 10.031 58.1765 10.1399 58.1765 10.2902V14.021C58.1765 14.161 58.2818 14.2802 58.4272 14.2802H66.5889C67.3713 14.2802 68.3116 13.9095 68.3116 12.1595C68.3116 10.4095 67.3738 10.0387 66.5889 10.0387H58.4272V10.0284V10.031Z" fill="currentColor"/>
+<path d="M75.6929 21.0522V6.98218H88.2302C91.3745 6.98218 92.9015 8.17218 92.9015 10.6222C92.9015 12.1026 92.3123 13.0825 91.0836 13.6011C90.9858 13.64 90.9282 13.7411 90.9282 13.8422C90.9282 13.9511 90.9959 14.0418 91.0912 14.0833C92.7461 14.7237 93.5585 15.7529 93.5585 17.2333C93.5585 19.8026 91.9236 21.0444 88.5586 21.0444H75.7005L75.6904 21.0548L75.6929 21.0522ZM79.8703 15.4522C79.7349 15.4522 79.6196 15.5611 79.6196 15.7114V17.9125C79.6196 18.0525 79.7249 18.1718 79.8703 18.1718H87.5732C89.2657 18.1718 89.6243 17.4329 89.6243 16.8107C89.6243 16.1885 89.2657 15.4496 87.5732 15.4496H79.8703V15.4522ZM79.8703 9.85996C79.7349 9.85996 79.6196 9.96885 79.6196 10.1192V12.3203C79.6196 12.4603 79.7249 12.5796 79.8703 12.5796H87.4077C88.8294 12.5796 89.1278 11.8407 89.1278 11.2185C89.1278 10.5963 88.8269 9.85736 87.4077 9.85736H79.8703V9.85996Z" fill="currentColor"/>
+<path d="M100.105 6.98218H96.1787V21.0522H100.105V6.98218Z" fill="currentColor"/>
+<path d="M109.787 21.052V10.2928C109.787 10.1528 109.682 10.0335 109.537 10.0335H102.736V6.98462H120.765V10.0335H113.965C113.829 10.0335 113.714 10.1424 113.714 10.2928V21.052H109.787Z" fill="currentColor"/>
+<path d="M127.321 10.28V12.8311C127.321 12.9711 127.437 13.08 127.572 13.08H138.316L137.108 16.1289H127.572C127.437 16.1289 127.321 16.2482 127.321 16.3882V21.047H123.395V6.97705H140.746L139.537 10.0259H127.574C127.439 10.0259 127.324 10.1348 127.324 10.2748L127.321 10.28Z" fill="currentColor"/>
+<path d="M153.504 21.0522L152.13 17.6533C152.09 17.5522 152.004 17.4925 151.897 17.4925H144.923C144.826 17.4925 144.73 17.5522 144.69 17.6533L143.316 21.0522H139.099L143.875 9.20144C144.495 7.7107 145.432 6.98218 146.759 6.98218H150.036C151.363 6.98218 152.31 7.71329 152.927 9.20144L157.704 21.0522H153.486H153.496H153.504ZM148.426 10.2022C147.99 10.2022 147.604 10.4718 147.441 10.8814L146.212 13.9226C146.182 14.0029 146.192 14.0937 146.232 14.1637C146.27 14.2337 146.358 14.2726 146.435 14.2726H150.4C150.487 14.2726 150.565 14.2337 150.603 14.1637C150.643 14.0937 150.66 14.0029 150.623 13.9226L149.394 10.8814C149.229 10.4718 148.833 10.2022 148.409 10.2022H148.429H148.426Z" fill="currentColor"/>
+<path d="M160.478 21.0522V6.98218H173.669C176.814 6.98218 178.341 8.17218 178.341 10.6222C178.341 12.1026 177.751 13.0825 176.523 13.6011C176.425 13.64 176.367 13.7411 176.367 13.8422C176.367 13.9433 176.435 14.0418 176.533 14.0833C178.188 14.7237 179 15.7529 179 17.2333C179 19.8026 177.365 21.0444 174 21.0444H160.48V21.0548L160.478 21.0522ZM164.655 15.4522C164.52 15.4522 164.404 15.5611 164.404 15.7114V17.9125C164.404 18.0525 164.51 18.1718 164.655 18.1718H173.02C174.712 18.1718 175.071 17.4329 175.071 16.8107C175.071 16.1885 174.712 15.4496 173.02 15.4496H164.655V15.4522ZM164.655 9.85996C164.52 9.85996 164.404 9.96885 164.404 10.1192V12.3203C164.404 12.4603 164.51 12.5796 164.655 12.5796H172.857C174.279 12.5796 174.579 11.8407 174.579 11.2185C174.579 10.5963 174.279 9.85736 172.857 9.85736H164.655V9.85996Z" fill="currentColor"/>
+</svg>
+                </a>
+            </div>
+            <nav class="navigation">
+                <ul class="menu header-menu">
+                    <li>
+                        <a href="nest.html" data-slide="0">
+                            <span class="menu-text">NEST</span>
+                            <span class="menu-icon menu-icon-next"><svg width="24" height="9" viewBox="0 0 24 9" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 4.36011H23.25M20.25 8.36011L23.25 4.36011L20.25 0.360107" stroke-width="1.2" stroke="#F5F2F0"/></svg>
+</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="raven.html" data-slide="1">
+                            <span class="menu-text">RAVEN</span>
+                            <span class="menu-icon menu-icon-next"><svg width="24" height="9" viewBox="0 0 24 9" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 4.36011H23.25M20.25 8.36011L23.25 4.36011L20.25 0.360107" stroke-width="1.2" stroke="#F5F2F0"/></svg>
+</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="rafti.html" data-slide="2">
+                            <span class="menu-text">RAFTI</span>
+                            <span class="menu-icon"><svg width="9" height="6" viewBox="0 0 9 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.423828 0.424316L4.42383 4.42432L8.42383 0.424316" stroke-width="1.2" stroke="currentColor"/></svg></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#company" data-slide="4">
+                            <span class="menu-text">Company</span>
+                            <span class="menu-icon"><svg width="9" height="6" viewBox="0 0 9 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.423828 0.424316L4.42383 4.42432L8.42383 0.424316" stroke-width="1.2" stroke="currentColor"/></svg></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#newsroom" data-slide="7">
+                            <span class="menu-text">Newsroom</span>
+                            <span class="menu-icon"><svg width="9" height="6" viewBox="0 0 9 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.423828 0.424316L4.42383 4.42432L8.42383 0.424316" stroke-width="1.2" stroke="currentColor"/></svg></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="header-dropdown">
+                <div class="header-dropdown-columns">
+                    <div class="header-dropdown-image">
+                        <div class="header-dropdown-slider swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-1.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-2.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-3.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-4.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-5.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-6.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-7.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-8.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-9.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#">
+                                        <img src="upload/menu-10.jpg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="header-dropdown-list">
+                        <li><a href="nest.html" data-slide="0">Overview</a></li>
+                    </ul>
+                    <ul class="header-dropdown-list">
+                        <li><a href="raven.html" data-slide="1">Overview</a></li>
+                    </ul>
+                    <ul class="header-dropdown-list">
+                        <li><a href="rafti.html" data-slide="2">Chemical Propulsion</a></li>
+                        <li><a href="#" data-slide="3">Electric Propulsion</a></li>
+                    </ul>
+                    <ul class="header-dropdown-list">
+                        <li><a href="#company" data-slide="4">About Us</a></li>
+                        <li><a href="#" data-slide="5">Missions</a></li>
+                        <li><a href="#" data-slide="6">Careers</a></li>
+                    </ul>
+                    <ul class="header-dropdown-list">
+                        <li><a href="#newsroom" data-slide="7">News and Media</a></li>
+                        <li><a href="blog.html" data-slide="8">Blogs</a></li>
+                        <li><a href="#" data-slide="9">Media Kit</a></li>
+                    </ul>
+                </div>
+            </div>
+            <!-- /.header-dropdown -->
+        </div>
+        <!-- /.header-panel -->
+        <div class="header-sidebar dark">
+            <a href="#" class="button">
+                <span class="button-text">
+                    Contact
+                </span>
+                <span class="button-icon">
+<svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 5.03027H10.5M6 9.53027L10.5 5.03027L6 0.530273" stroke-width="1.5" stroke="currentColor"/></svg>                </span>
+            </a>
+        </div>
+    </div>
+    <!-- /.container -->
+</header>    <div class="content-site">
+
+        <section class="hero-product dark">
+            <div class="container">
+                <div class="hero-product-wrap">
+                    <div class="background">
+                        <img src="upload/hero-raven.png" alt="">
+                    </div>
+                    <div class="title h1">
+                        <h1>Never Leave Station to Refuel.</h1>
+                    </div>
+                    <div class="hero-product-name gradient-text" data-text="Raven">Raven</div>
+                    <div class="hero-product-meta">
+                        <div class="hero-product-meta-column">
+                            <div class="hero-product-meta-title">01 / ROLE</div>
+                            <div class="hero-product-meta-value">Refueling shuttle</div>
+                        </div>
+                        <div class="hero-product-meta-column">
+                            <div class="hero-product-meta-title">02 / SERVICE</div>
+                            <div class="hero-product-meta-value">On demand or scheduled</div>
+                        </div>
+                        <div class="hero-product-meta-column">
+                            <div class="hero-product-meta-title">03 / PROGRAM STATUS</div>
+                            <div class="hero-product-meta-value">In development</div>
+                        </div>
+                        <div class="hero-product-meta-column">
+                            <div class="hero-product-meta-title">04 / INTERFACE</div>
+                            <div class="hero-product-meta-value">GRIP™ to RAFTI®</div>
+                        </div>
+                    </div>
+                    <!-- /.hero-product-meta -->
+                </div>
+                <!-- /.hero-product-wrap -->
+            </div>
+            <!-- /.container -->
+        </section>
+        <!-- /.hero-product -->
+
+        <section class="about dark">
+            <div class="container">
+                <div class="about-columns">
+                    <div class="about-column">
+                        <div class="title h1">
+                            <h3>
+                                Fuel Delivery<br>
+                                as a <span class="accent">Service</span>
+                            </h3>
+                        </div>
+                    </div>
+                    <!-- /.about-column -->
+                    <div class="about-column">
+                        <div class="description">
+                            <p>
+                                The RAVEN Refueling Shuttle moves for the mission. It holds no fixed post and belongs to no single customer. It reloads at whichever NEST Fuel Depot is closest to the next job, crosses to the client, delivers fuel, and goes again.
+                            </p>
+                        </div>
+                        <div class="buttons">
+                            <a href="#" class="button">
+                                <span class="button-text">
+                                    Contact us
+                                </span>
+                                <span class="button-icon">
+<svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 5.03027H10.5M6 9.53027L10.5 5.03027L6 0.530273" stroke-width="1.5" stroke="currentColor"/></svg>                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- /.about-column -->
+                </div>
+                <!-- /.about-columns -->
+            </div>
+            <!-- /.container -->
+        </section>
+        <!-- /.about -->
+
+        <section class="intro dark">
+            <div class="background">
+                <video poster="upload/raven.jpg" muted playsinline width="1920" height="1606" preload="auto" class="video-play-once">
+                    <source src="upload/raven.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="container">
+                <div class="title h2">
+                    <h3>The mission demands more maneuver. The margin says no. You request a fuel delivery. RAVEN transfers to your orbit and closes for docking and fuel transfer.</h3>
+                </div>
+                <div class="intro-push"></div>
+                <div class="intro-stages">
+                    <div class="intro-stage">
+                        <div class="intro-stage-number caption">01</div>
+                        <div class="intro-stage-title">Request</div>
+                        <div class="description">
+                            <p>On demand or scheduled</p>
+                        </div>
+                    </div>
+                    <!-- /.intro-stage -->
+                    <div class="intro-stage">
+                        <div class="intro-stage-number caption">02</div>
+                        <div class="intro-stage-title">Transit</div>
+                        <div class="description">
+                            <p>From the nearest depot</p>
+                        </div>
+                    </div>
+                    <!-- /.intro-stage -->
+                    <div class="intro-stage">
+                        <div class="intro-stage-number caption">03</div>
+                        <div class="intro-stage-title">Deliver</div>
+                        <div class="description">
+                            <p>On station, in place</p>
+                        </div>
+                    </div>
+                    <!-- /.intro-stage -->
+                </div>
+                <!-- /.intro-stages -->
+            </div>
+            <!-- /.container -->
+        </section>
+        <!-- /.intro -->
+
+        <div id="accordion-layer-1"></div>
+        <section class="accordion-fixed dark section-sticky">
+            <div class="object-mask"></div>
+            <div class="container">
+                <header class="section-header object-scale">
+                    <div class="title h1">
+                        <h3>Delivery at the <span class="accent">Last Meter</span></h3>
+                    </div>
+                </header>
+                <div class="accordion-fixed-slider swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide is-open">
+                            <a href="#accordion-layer-1" class="accordion-slide">
+                                <div class="background">
+                                    <img src="upload/accordion-slide-1.jpg" alt="">
+                                    <div class="accordion-slide-mask"></div>
+                                </div>
+                                <div class="accordion-slide-number">01</div>
+                                <div class="accordion-slide-content">
+                                    <div class="title h3">Docking</div>
+                                    <div class="description">
+                                        <p>Computer vision reads the fiducials on your spacecraft and holds pose through final approach. GRIP captures the RAFTI port and hard mates, establishing mechanical lock and the sealed propellant path in the same action.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#accordion-layer-2" class="accordion-slide">
+                                <div class="background">
+                                    <img src="upload/accordion-slide-1.jpg" alt="">
+                                    <div class="accordion-slide-mask"></div>
+                                </div>
+                                <div class="accordion-slide-number">02</div>
+                                <div class="accordion-slide-content">
+                                    <div class="title h3">Fluid transfer</div>
+                                    <div class="description">
+                                        <p>With the coupling verified and leak checked, propellant moves under controlled flow into your tank. Mass is metered continuously and transfer terminates at the commanded load, so you receive the quantity you ordered and the record to prove it.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide">
+                            <a href="#accordion-layer-3" class="accordion-slide">
+                                <div class="background">
+                                    <img src="upload/accordion-slide-1.jpg" alt="">
+                                    <div class="accordion-slide-mask"></div>
+                                </div>
+                                <div class="accordion-slide-number">03</div>
+                                <div class="accordion-slide-content">
+                                    <div class="title h3">Release</div>
+                                    <div class="description">
+                                        <p>GRIP safes the line, disconnects the fluid coupling and releases capture. The shuttle pushes off to a safe standoff. Your spacecraft resumes the mission with the margin it needed, and RAVEN departs for the next client.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- /.container -->
+        </section>
+        <!-- /.accordion-fixed -->
+        <div class="accordion-fixed-layer" id="accordion-layer-2"></div>
+        <div class="accordion-fixed-layer" id="accordion-layer-3"></div>
+        <div class="accordion-fixed-push"></div>
+
+        <section class="features section-transition">
+            <div class="features-header container">
+                <header class="section-header">
+                    <div class="title h1">
+                        <h3>In-space <span class="accent">Fuel as a Service.</span></h3>
+                    </div>
+                    <div class="buttons">
+                        <a href="#" class="button button-ghost">
+                            <span class="button-text">
+                                Read whitepapers
+                            </span>
+                            <span class="button-icon">
+<svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 5.03027H10.5M6 9.53027L10.5 5.03027L6 0.530273" stroke-width="1.5" stroke="currentColor"/></svg>                            </span>
+                        </a>
+                    </div>
+                </header>
+            </div>
+            <!-- /.container -->
+            <div class="features-wrapper">
+                <div class="container">
+                    <div class="features-list">
+                        <div class="features-item">
+                            <div class="features-item-caption">
+                                <div class="features-item-icon"><img src="upload/feature-1.svg" alt=""></div>
+                                <div class="features-item-number caption">01</div>
+                            </div>
+                            <div class="features-item-text">
+                                <div class="features-item-title h2">On demand</div>
+                                <div class="description">
+                                    <p>Call for fuel after a maneuver you did not plan. RAVEN is dispatched to your orbit.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- /.features-item -->
+                        <div class="features-item">
+                            <div class="features-item-caption">
+                                <div class="features-item-icon"><img src="upload/feature-2.svg" alt=""></div>
+                                <div class="features-item-number caption">02</div>
+                            </div>
+                            <div class="features-item-text">
+                                <div class="features-item-title h2">On schedule</div>
+                                <div class="description">
+                                    <p>Set deliveries against your mission timeline and keep flying on plan.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- /.features-item -->
+                        <div class="features-item">
+                            <div class="features-item-caption">
+                                <div class="features-item-icon"><img src="upload/feature-3.svg" alt=""></div>
+                                <div class="features-item-number caption">03</div>
+                            </div>
+                            <div class="features-item-text">
+                                <div class="features-item-title h2">On reserve</div>
+                                <div class="description">
+                                    <p>Hold capacity in advance for a planned campaign.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- /.features-item -->
+                    </div>
+                    <!-- /.features-list -->
+                </div>
+                <!-- /.container -->
+            </div>
+            <!-- /.features-wrapper -->
+        </section>
+        <!-- /.features -->
+
+        <section class="connect section-sticky">
+            <div class="hr">
+                <div class="container-fluid">
+                    <div class="hr-line"></div>
+                </div>
+            </div>
+            <div class="connect-bottom"></div>
+            <div class="object-mask object-mask-bottom"></div>
+            <div class="container object-scale">
+                <div class="connect-columns">
+                    <div class="connect-column">
+                        <div class="title h1">
+                            <h4>Connect to the<br> <span class="accent">Refueling Network</span></h4>
+                        </div>
+                    </div>
+                    <div class="connect-column">
+                        <div class="description">
+                            <p>
+                                What could you do with more Delta-V?
+                            </p>
+                        </div>
+                        <div class="buttons">
+                            <a href="#" class="button button-ghost">
+                                <span class="button-text">
+                                    Contact us
+                                </span>
+                                <span class="button-icon">
+<svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 5.03027H10.5M6 9.53027L10.5 5.03027L6 0.530273" stroke-width="1.5" stroke="currentColor"/></svg>                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- /.container -->
+        </section>
+        <!-- /.connect -->
+
+        <section class="cta-full dark section-transition">
+            <div class="cta-full-mask-background"></div>
+            <div class="background object-blur blur10" data-scroll data-scroll-speed="0.2" style="background-image: url('upload/cta-full.png');">
+            </div>
+            <div class="cta-full-mask"></div>
+            <div class="cta-full-content">
+                <div class="container">
+                    <div class="title h2">
+                        <h3>
+                            The passive fill and drain valve that connects you to Orbit Fab’s Refueling Network
+                        </h3>
+                    </div>
+                    <div class="buttons">
+                        <a href="#" class="button">
+                            <span class="button-text">
+                                Explore Rafti LP
+                            </span>
+                            <span class="button-icon">
+<svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 5.03027H10.5M6 9.53027L10.5 5.03027L6 0.530273" stroke-width="1.5" stroke="currentColor"/></svg>                            </span>
+                        </a>
+                    </div>
+                </div>
+                <!-- /.container -->
+            </div>
+        </section>
+        <!-- /.cta-full -->
+
+    </div>
+<footer class="footer-site dark">
+    <div class="hr">
+        <div class="container-fluid">
+            <div class="hr-line"></div>
+        </div>
+    </div>
+    <div class="footer-icon">
+        <div class="footer-icon element-animated">
+            <svg width="27" height="28" viewBox="0 0 27 28" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="footerGradient" x1="0" y1="0" x2="27" y2="0" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#2d2b32"/>
+                        <stop offset="1" stop-color="#2d2b32"/>
+                    </linearGradient>
+                    <clipPath id="footerClip">
+                        <rect class="footer-icon-clip" x="0" y="0" width="27" height="28"/>
+                    </clipPath>
+                </defs>
+
+                <path d="M26.6778 14.6793C26.6251 15.8096 26.4421 16.9089 26.1412 17.9563C25.8252 19.0478 25.3864 20.0848 24.8348 21.0493C22.5656 25.0315 18.4358 27.7744 13.6992 27.9896C13.4961 28 13.283 28 13.0799 28C7.18992 28 2.17001 24.15 0.274383 18.76C0.264353 18.7289 0.244293 18.6407 0.206681 18.5111C-0.257196 16.7404 1.03915 14.98 2.81693 14.98H11.2269L9.9481 18.1507H3.43627C3.39866 18.1507 3.38863 18.1896 3.38863 18.2207C4.99339 22.1096 8.72698 24.8293 13.0899 24.8293H13.5062C17.3401 24.6737 20.6699 22.3689 22.38 19.0633C23.0997 17.6737 23.5309 16.1078 23.5936 14.4511C23.6889 11.9156 22.9342 9.56408 21.5977 7.67408C20.7753 6.50741 19.7322 5.51963 18.5336 4.77037C18.3205 4.64074 18.1098 4.51111 17.8867 4.39963C16.4449 3.62963 14.81 3.19926 13.0799 3.19926C8.67934 3.19926 4.91566 5.98111 3.35102 9.91926C3.34099 9.92963 3.35854 9.94 3.35854 9.94H15.6902L15.6525 10.0307L14.4239 13.0796V13.1107H2.53861C0.7182 13.1107 -0.507941 11.1896 0.206681 9.46037C1.12441 6.70963 2.85705 4.35038 5.10121 2.67038C7.34538 1.00075 10.1011 0.0103726 13.0799 0.0103726V0C15.2263 0 17.2573 0.510738 19.0652 1.43111C19.2407 1.50889 19.4137 1.61 19.5892 1.70074C23.9998 4.17926 26.9285 9.08963 26.6778 14.6793Z" fill="#27252b"/>
+
+                <path d="M26.6778 14.6793C26.6251 15.8096 26.4421 16.9089 26.1412 17.9563C25.8252 19.0478 25.3864 20.0848 24.8348 21.0493C22.5656 25.0315 18.4358 27.7744 13.6992 27.9896C13.4961 28 13.283 28 13.0799 28C7.18992 28 2.17001 24.15 0.274383 18.76C0.264353 18.7289 0.244293 18.6407 0.206681 18.5111C-0.257196 16.7404 1.03915 14.98 2.81693 14.98H11.2269L9.9481 18.1507H3.43627C3.39866 18.1507 3.38863 18.1896 3.38863 18.2207C4.99339 22.1096 8.72698 24.8293 13.0899 24.8293H13.5062C17.3401 24.6737 20.6699 22.3689 22.38 19.0633C23.0997 17.6737 23.5309 16.1078 23.5936 14.4511C23.6889 11.9156 22.9342 9.56408 21.5977 7.67408C20.7753 6.50741 19.7322 5.51963 18.5336 4.77037C18.3205 4.64074 18.1098 4.51111 17.8867 4.39963C16.4449 3.62963 14.81 3.19926 13.0799 3.19926C8.67934 3.19926 4.91566 5.98111 3.35102 9.91926C3.34099 9.92963 3.35854 9.94 3.35854 9.94H15.6902L15.6525 10.0307L14.4239 13.0796V13.1107H2.53861C0.7182 13.1107 -0.507941 11.1896 0.206681 9.46037C1.12441 6.70963 2.85705 4.35038 5.10121 2.67038C7.34538 1.00075 10.1011 0.0103726 13.0799 0.0103726V0C15.2263 0 17.2573 0.510738 19.0652 1.43111C19.2407 1.50889 19.4137 1.61 19.5892 1.70074C23.9998 4.17926 26.9285 9.08963 26.6778 14.6793Z" fill="url(#footerGradient)" clip-path="url(#footerClip)"/>
+            </svg>
+        </div>
+    </div>
+    <div class="container">
+        <div class="footer-columns">
+            <div class="footer-main">
+                <div class="title h1">
+                    <h5>Fuel for <span class="accent">More</span></h5>
+                </div>
+                <div class="footer-contact">
+                    <p>
+                        Lafayette, Colorado / United States<br>
+                        Harwell, Oxfordshire / United Kingdom
+                    </p>
+                </div>
+            </div>
+            <div class="footer-navigation">
+                <ul>
+                    <li>Products
+                        <ul>
+                            <li><a href="raven.html">RAVEN</a></li>
+                            <li><a href="rafti.html">RAFTI Chemical</a></li>
+                            <li><a href="#">RAFTI Electric</a></li>
+                            <li><a href="nest.html">NEST</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
+                    <li>Company
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Missions</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
+                    <li>Newsroom
+                        <ul>
+                            <li><a href="#">News and Media</a></li>
+                            <li><a href="blog.html">Blogs</a></li>
+                            <li><a href="#">Media Kit</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- /.footer-columns -->
+    </div>
+    <!-- /.container -->
+    <div class="footer-bottom-wrapper">
+        <div class="hr mobile-and-tablet-only">
+            <div class="container-fluid">
+                <div class="hr-line"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <a href="#" class="footer-logo-link">
+<svg width="179" height="28" viewBox="0 0 179 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M26.6778 14.6795C26.6251 15.8099 26.4421 16.9091 26.1412 17.9565C25.8252 19.048 25.3864 20.0851 24.8348 21.0495C22.5656 25.0317 18.4358 27.7747 13.6992 27.9899C13.4961 28.0002 13.283 28.0002 13.0799 28.0002C7.18992 28.0002 2.17001 24.1502 0.274383 18.7602C0.264353 18.7291 0.244293 18.641 0.206681 18.5114C-0.257196 16.7406 1.03915 14.9802 2.81693 14.9802H11.2269L9.9481 18.151H3.43627C3.39866 18.151 3.38863 18.1899 3.38863 18.221C4.99339 22.1099 8.72698 24.8295 13.0899 24.8295H13.5062C17.3401 24.6739 20.6699 22.3691 22.38 19.0636C23.0997 17.6739 23.5309 16.108 23.5936 14.4514C23.6889 11.9158 22.9342 9.56432 21.5977 7.67432C20.7753 6.50765 19.7322 5.51987 18.5336 4.77061C18.3205 4.64098 18.1098 4.51136 17.8867 4.39987C16.4449 3.62987 14.81 3.1995 13.0799 3.1995C8.67934 3.1995 4.91566 5.98136 3.35102 9.91951C3.34099 9.92988 3.35854 9.94024 3.35854 9.94024H15.6902L15.6525 10.031L14.4239 13.0799V13.111H2.53861C0.7182 13.111 -0.507941 11.1899 0.206681 9.46061C1.12441 6.70987 2.85705 4.35062 5.10121 2.67062C7.34538 1.00099 10.1011 0.0106167 13.0799 0.0106167V0.000244141C15.2263 0.000244141 17.2573 0.510982 19.0652 1.43135C19.2407 1.50913 19.4137 1.61024 19.5892 1.70098C23.9998 4.1795 26.9285 9.08987 26.6778 14.6795Z" fill="currentColor"/>
+<path d="M37.3797 21.4229C33.601 21.4229 31.7681 19.5277 31.7681 15.6206V12.4084C31.7681 8.50139 33.601 6.6062 37.3797 6.6062H46.0154C49.7941 6.6062 51.627 8.50139 51.627 12.4084V15.6206C51.627 19.5277 49.7941 21.4229 46.0154 21.4229H37.3797ZM38.0718 10.1788C36.2088 10.1788 35.2208 11.2003 35.2208 13.1266V14.9155C35.2208 16.8418 36.2088 17.8632 38.0718 17.8632H45.3233C47.1863 17.8632 48.1743 16.8418 48.1743 14.9155V13.1266C48.1743 11.2003 47.1863 10.1788 45.3233 10.1788H38.0718Z" fill="currentColor"/>
+<path d="M68.1837 21.0521L65.3101 17.2513C65.2625 17.1917 65.1948 17.1502 65.1171 17.1502H58.4347C58.2993 17.1502 58.184 17.2591 58.184 17.4095V21.0495H54.2573V6.97949H67.5744C70.7187 6.97949 72.2457 8.44949 72.2457 11.4699C72.2457 13.4195 71.3757 14.9102 69.5753 15.9991C69.5176 16.038 69.47 16.1002 69.46 16.1702C69.4499 16.2402 69.46 16.3206 69.4976 16.3699L72.8149 21.0495H68.1812L68.1837 21.0521ZM58.4272 10.031C58.2918 10.031 58.1765 10.1399 58.1765 10.2902V14.021C58.1765 14.161 58.2818 14.2802 58.4272 14.2802H66.5889C67.3713 14.2802 68.3116 13.9095 68.3116 12.1595C68.3116 10.4095 67.3738 10.0387 66.5889 10.0387H58.4272V10.0284V10.031Z" fill="currentColor"/>
+<path d="M75.6929 21.0522V6.98218H88.2302C91.3745 6.98218 92.9015 8.17218 92.9015 10.6222C92.9015 12.1026 92.3123 13.0825 91.0836 13.6011C90.9858 13.64 90.9282 13.7411 90.9282 13.8422C90.9282 13.9511 90.9959 14.0418 91.0912 14.0833C92.7461 14.7237 93.5585 15.7529 93.5585 17.2333C93.5585 19.8026 91.9236 21.0444 88.5586 21.0444H75.7005L75.6904 21.0548L75.6929 21.0522ZM79.8703 15.4522C79.7349 15.4522 79.6196 15.5611 79.6196 15.7114V17.9125C79.6196 18.0525 79.7249 18.1718 79.8703 18.1718H87.5732C89.2657 18.1718 89.6243 17.4329 89.6243 16.8107C89.6243 16.1885 89.2657 15.4496 87.5732 15.4496H79.8703V15.4522ZM79.8703 9.85996C79.7349 9.85996 79.6196 9.96885 79.6196 10.1192V12.3203C79.6196 12.4603 79.7249 12.5796 79.8703 12.5796H87.4077C88.8294 12.5796 89.1278 11.8407 89.1278 11.2185C89.1278 10.5963 88.8269 9.85736 87.4077 9.85736H79.8703V9.85996Z" fill="currentColor"/>
+<path d="M100.105 6.98218H96.1787V21.0522H100.105V6.98218Z" fill="currentColor"/>
+<path d="M109.787 21.052V10.2928C109.787 10.1528 109.682 10.0335 109.537 10.0335H102.736V6.98462H120.765V10.0335H113.965C113.829 10.0335 113.714 10.1424 113.714 10.2928V21.052H109.787Z" fill="currentColor"/>
+<path d="M127.321 10.28V12.8311C127.321 12.9711 127.437 13.08 127.572 13.08H138.316L137.108 16.1289H127.572C127.437 16.1289 127.321 16.2482 127.321 16.3882V21.047H123.395V6.97705H140.746L139.537 10.0259H127.574C127.439 10.0259 127.324 10.1348 127.324 10.2748L127.321 10.28Z" fill="currentColor"/>
+<path d="M153.504 21.0522L152.13 17.6533C152.09 17.5522 152.004 17.4925 151.897 17.4925H144.923C144.826 17.4925 144.73 17.5522 144.69 17.6533L143.316 21.0522H139.099L143.875 9.20144C144.495 7.7107 145.432 6.98218 146.759 6.98218H150.036C151.363 6.98218 152.31 7.71329 152.927 9.20144L157.704 21.0522H153.486H153.496H153.504ZM148.426 10.2022C147.99 10.2022 147.604 10.4718 147.441 10.8814L146.212 13.9226C146.182 14.0029 146.192 14.0937 146.232 14.1637C146.27 14.2337 146.358 14.2726 146.435 14.2726H150.4C150.487 14.2726 150.565 14.2337 150.603 14.1637C150.643 14.0937 150.66 14.0029 150.623 13.9226L149.394 10.8814C149.229 10.4718 148.833 10.2022 148.409 10.2022H148.429H148.426Z" fill="currentColor"/>
+<path d="M160.478 21.0522V6.98218H173.669C176.814 6.98218 178.341 8.17218 178.341 10.6222C178.341 12.1026 177.751 13.0825 176.523 13.6011C176.425 13.64 176.367 13.7411 176.367 13.8422C176.367 13.9433 176.435 14.0418 176.533 14.0833C178.188 14.7237 179 15.7529 179 17.2333C179 19.8026 177.365 21.0444 174 21.0444H160.48V21.0548L160.478 21.0522ZM164.655 15.4522C164.52 15.4522 164.404 15.5611 164.404 15.7114V17.9125C164.404 18.0525 164.51 18.1718 164.655 18.1718H173.02C174.712 18.1718 175.071 17.4329 175.071 16.8107C175.071 16.1885 174.712 15.4496 173.02 15.4496H164.655V15.4522ZM164.655 9.85996C164.52 9.85996 164.404 9.96885 164.404 10.1192V12.3203C164.404 12.4603 164.51 12.5796 164.655 12.5796H172.857C174.279 12.5796 174.579 11.8407 174.579 11.2185C174.579 10.5963 174.279 9.85736 172.857 9.85736H164.655V9.85996Z" fill="currentColor"/>
+</svg>
+                    </a>
+                </div>
+                <div class="footer-copyright">
+                    © 2026 ORBIT FAB, INC.
+                </div>
+                <div class="footer-social">
+                    <li><a href="#" target="_blank" title="linkedin"><svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.66208 9.53541H8.3512V21.3563H4.66208V9.53541ZM6.53019 3.63281C7.72327 3.63281 8.64947 4.60611 8.64947 5.75209C8.64947 6.89808 7.67617 7.87138 6.53019 7.87138C5.38421 7.87138 4.41091 6.89808 4.41091 5.75209C4.37951 4.59041 5.33711 3.63281 6.53019 3.63281Z" fill="currentColor"/>
+<path d="M10.6592 9.53579H14.207V11.137H14.2855C14.9919 9.91256 16.342 9.15903 17.7549 9.23753C21.4754 9.23753 22.1504 11.7022 22.1504 14.8732V21.3567H18.4613V15.6111C18.4613 14.2296 18.4299 12.4871 16.5618 12.4871C14.6937 12.4871 14.364 13.9784 14.364 15.5012V21.3567H10.7063L10.6749 9.53579H10.6592Z" fill="currentColor"/>
+</svg>
+</a></li>
+                    <li><a href="#" target="_blank" title="x"><svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.1202 20.9395L14.7739 11.6967L20.4894 5.08008H18.5843L13.9243 10.4738L10.2298 5.08008H5.22221L11.1437 13.7049L4.90039 20.9395H6.80558L11.9805 14.9407L16.0998 20.9395H21.1073H21.1202ZM9.48314 6.52184L18.3783 19.4977H16.8593L7.95126 6.52184H9.47026H9.48314Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+</svg>
+</a></li>
+                    <li><a href="#" target="_blank" title="facebook"><svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.0771 12.5293C22.0771 7.51783 18.0202 3.46094 13.0088 3.46094C7.99732 3.46094 3.94043 7.51783 3.94043 12.5293C3.94043 16.7851 6.87041 20.3514 10.8212 21.3325V15.3002H8.95189V12.5293H10.8212V11.3361C10.8212 8.24701 12.2133 6.81517 15.2494 6.81517C15.8194 6.81517 16.8138 6.92123 17.2248 7.04055V9.54628C17.0126 9.51976 16.6414 9.50651 16.1774 9.50651C14.6925 9.50651 14.1224 10.0633 14.1224 11.535V12.516H17.0789L16.5751 15.2869H14.1224V21.5181C18.6168 20.9745 22.0904 17.1563 22.0904 12.516" fill="currentColor"/>
+</svg>
+</a></li>
+                    <li><a href="#" target="_blank" title="instagram"><svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.0097 6.41789C15.1493 6.41789 15.4103 6.41789 16.2583 6.47008C17.0411 6.50922 17.4716 6.63969 17.7456 6.74406C18.1239 6.88757 18.3849 7.07022 18.6719 7.3442C18.9589 7.61818 19.1285 7.89216 19.272 8.27051C19.3764 8.55753 19.5069 8.97502 19.546 9.75781C19.5852 10.6058 19.5982 10.8537 19.5982 13.0064C19.5982 15.1591 19.5982 15.407 19.546 16.255C19.5069 17.0378 19.3764 17.4683 19.272 17.7423C19.1285 18.1207 18.9459 18.3816 18.6719 18.6686C18.3979 18.9556 18.1239 19.1252 17.7456 19.2688C17.4586 19.3731 17.0411 19.5036 16.2583 19.5427C15.4103 19.5819 15.1624 19.5949 13.0097 19.5949C10.857 19.5949 10.6091 19.5949 9.76109 19.5427C8.9783 19.5036 8.54776 19.3731 8.27379 19.2688C7.89544 19.1252 7.63451 18.9426 7.34748 18.6686C7.06046 18.3816 6.89085 18.1207 6.74734 17.7423C6.64297 17.4553 6.5125 17.0378 6.47336 16.255C6.43422 15.407 6.42118 15.1591 6.42118 13.0064C6.42118 10.8537 6.42118 10.6058 6.47336 9.75781C6.5125 8.97502 6.64297 8.54448 6.74734 8.27051C6.89085 7.89216 7.0735 7.63122 7.34748 7.3442C7.62146 7.05718 7.89544 6.88757 8.27379 6.74406C8.56081 6.63969 8.9783 6.50922 9.76109 6.47008C10.6091 6.43094 10.857 6.41789 13.0097 6.41789ZM13.0097 4.96973C10.8309 4.96973 10.5569 4.96973 9.69586 5.02191C8.83479 5.06105 8.26074 5.19152 7.73888 5.40026C7.21702 5.60901 6.76039 5.88299 6.3168 6.32657C5.87322 6.77015 5.59924 7.22678 5.3905 7.74864C5.1948 8.25746 5.05129 8.84455 5.01215 9.70563C4.97301 10.5667 4.95996 10.8407 4.95996 13.0195C4.95996 15.1982 4.95996 15.4722 5.01215 16.3333C5.05129 17.1944 5.18175 17.7684 5.3905 18.2903C5.59924 18.8121 5.87322 19.2688 6.3168 19.7123C6.76039 20.1559 7.21702 20.4299 7.73888 20.6386C8.24769 20.8343 8.83479 20.9779 9.69586 21.017C10.5569 21.0561 10.8309 21.0692 13.0097 21.0692C15.1885 21.0692 15.4624 21.0692 16.3235 21.017C17.1846 20.9779 17.7586 20.8474 18.2805 20.6386C18.8024 20.4299 19.259 20.1559 19.7026 19.7123C20.1462 19.2688 20.4201 18.8121 20.6289 18.2903C20.8246 17.7814 20.9681 17.1944 21.0072 16.3333C21.0464 15.4722 21.0594 15.1982 21.0594 13.0195C21.0594 10.8407 21.0594 10.5667 21.0072 9.70563C20.9681 8.84455 20.8376 8.27051 20.6289 7.74864C20.4201 7.22678 20.1462 6.77015 19.7026 6.32657C19.259 5.88299 18.8024 5.60901 18.2805 5.40026C17.7717 5.20456 17.1846 5.06105 16.3235 5.02191C15.4624 4.98277 15.1885 4.96973 13.0097 4.96973Z" fill="currentColor"/>
+<path d="M13.0094 8.88379C10.7263 8.88379 8.88672 10.7364 8.88672 13.0065C8.88672 15.2766 10.7393 17.1292 13.0094 17.1292C15.2795 17.1292 17.1321 15.2766 17.1321 13.0065C17.1321 10.7364 15.2795 8.88379 13.0094 8.88379ZM13.0094 15.6941C11.5352 15.6941 10.3349 14.4938 10.3349 13.0195C10.3349 11.5453 11.5352 10.345 13.0094 10.345C14.4837 10.345 15.684 11.5453 15.684 13.0195C15.684 14.4938 14.4837 15.6941 13.0094 15.6941Z" fill="currentColor"/>
+<path d="M17.3024 9.69212C17.8356 9.69212 18.2678 9.25988 18.2678 8.72668C18.2678 8.19347 17.8356 7.76123 17.3024 7.76123C16.7692 7.76123 16.3369 8.19347 16.3369 8.72668C16.3369 9.25988 16.7692 9.69212 17.3024 9.69212Z" fill="currentColor"/>
+</svg>
+</a></li>
+                    <li><a href="#" target="_blank" title="youtube"><svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.6419 8.67173C21.434 7.89584 20.8383 7.28621 20.0485 7.07838C18.6491 6.69043 13.01 6.69043 13.01 6.69043C13.01 6.69043 7.37092 6.69043 5.97154 7.07838C5.19564 7.28621 4.58601 7.89584 4.36433 8.67173C3.99023 10.0711 3.99023 13.0084 3.99023 13.0084C3.99023 13.0084 3.99023 15.9458 4.36433 17.359C4.58601 18.121 5.19564 18.7445 5.97154 18.9523C7.37092 19.3403 13.01 19.3403 13.01 19.3403C13.01 19.3403 18.663 19.3403 20.0485 18.9523C20.8383 18.7445 21.434 18.121 21.6419 17.359C22.0298 15.9458 22.0298 13.0084 22.0298 13.0084C22.0298 13.0084 22.0298 10.0711 21.6419 8.67173ZM11.2227 15.7241V10.3067L15.8919 13.0084L11.2227 15.7241Z" fill="currentColor"/>
+</svg>
+</a></li>
+                </div>
+                <div class="footer-links">
+                    <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- /.container -->
+    </div>
+</footer></main>
+<!-- /.main-site -->
+<script src="js/locomotive-scroll.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
