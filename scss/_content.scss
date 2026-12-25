@@ -333,13 +333,20 @@
     padding-top: 20rem;
     padding-bottom: 16rem;
     background-color: var(--secondary);
+    &.compact {
+        padding-top: 0;
+        margin-top: -2.4rem;
+    }
+    &.dark {
+        background-color: var(--primary);
+    }
     .alm-listing {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 8rem 2.4rem;
     }
     .alm-btn-wrap {
-        margin-top: 8rem;
+        margin-top: 7.2rem;
         text-align: center;
     }
 }
@@ -350,6 +357,10 @@
         padding-bottom: 12rem;
         .alm-listing {
             grid-template-columns: 1fr;
+        }
+        &.compact {
+            padding-top: 2rem;
+            margin-top: 0;
         }
     }
 }
@@ -532,6 +543,66 @@
         padding-top: 10rem;
         .swiper-slide {
             width: 32rem;
+        }
+    }
+}
+
+.list-load {
+    background-color: var(--secondary);
+    position: relative;
+    padding-top: 20rem;
+    padding-bottom: 16rem;
+    z-index: 2;
+    &-item {
+        &:first-child {
+            border-top: 1px solid #DDD6D3;
+        }
+        border-bottom: 1px solid #DDD6D3;
+        padding: 2.6rem 0;
+        display: grid;
+        align-items: center;
+        gap: 0.8rem 3.2rem;
+        grid-template-columns: 19.2rem 1fr 14.4rem auto;
+        color: inherit;
+        &-title {
+            text-wrap: balance;
+            letter-spacing: -0.02em;
+        }
+        &-meta {
+            color: #65635F;
+        }
+        &:hover {
+            color: inherit;
+        }
+    }
+    .alm-listing {
+        margin-top: 8rem;
+    }
+    .alm-btn-wrap {
+        margin-top: 7.2rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: $tablet) {
+    .list-load {
+        padding-top: 16rem;
+        padding-bottom: 12rem;
+        &-item {
+            grid-template-columns: 19.2rem 1fr;
+        }
+        .alm-listing {
+            margin-top: 4rem;
+        }
+    }
+}
+
+@media (max-width: $mobile) {
+    .list-load {
+        padding-top: 10rem;
+        padding-bottom: 8rem;
+        &-item {
+            grid-template-columns: 1fr;
         }
     }
 }
